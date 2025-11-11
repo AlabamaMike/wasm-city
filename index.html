@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCity - Build Your Dream City</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>🏙️ WebCity</h1>
+            <div id="stats">
+                <div class="stat-item">
+                    <span class="stat-label">💰 Budget:</span>
+                    <span id="budget">$50,000</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">👥 Population:</span>
+                    <span id="population">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">📅 Date:</span>
+                    <span id="date">Jan 1900</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">😊 Satisfaction:</span>
+                    <span id="satisfaction">50%</span>
+                </div>
+            </div>
+        </header>
+
+        <div id="main-content">
+            <aside id="toolbar">
+                <h3>Build Menu</h3>
+
+                <div class="tool-section">
+                    <h4>Infrastructure</h4>
+                    <button class="tool-btn" data-tool="road" data-cost="10">
+                        🛣️ Road ($10)
+                    </button>
+                    <button class="tool-btn" data-tool="power" data-cost="20">
+                        ⚡ Power Line ($20)
+                    </button>
+                    <button class="tool-btn" data-tool="water" data-cost="15">
+                        💧 Water Pipe ($15)
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h4>Zones</h4>
+                    <button class="tool-btn" data-tool="residential" data-cost="100">
+                        🏠 Residential ($100)
+                    </button>
+                    <button class="tool-btn" data-tool="commercial" data-cost="150">
+                        🏪 Commercial ($150)
+                    </button>
+                    <button class="tool-btn" data-tool="industrial" data-cost="200">
+                        🏭 Industrial ($200)
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h4>Services</h4>
+                    <button class="tool-btn" data-tool="park" data-cost="50">
+                        🌳 Park ($50)
+                    </button>
+                    <button class="tool-btn" data-tool="police" data-cost="500">
+                        👮 Police ($500)
+                    </button>
+                    <button class="tool-btn" data-tool="fire" data-cost="500">
+                        🚒 Fire Station ($500)
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h4>Tools</h4>
+                    <button class="tool-btn" data-tool="bulldoze" data-cost="5">
+                        🚧 Bulldoze ($5)
+                    </button>
+                    <button class="tool-btn" data-tool="info">
+                        ℹ️ Info
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h4>Game Speed</h4>
+                    <button id="pause-btn">⏸️ Pause</button>
+                    <button id="speed-btn" data-speed="1">▶️ Normal</button>
+                </div>
+            </aside>
+
+            <main id="game-area">
+                <canvas id="game-canvas"></canvas>
+                <div id="info-panel" class="hidden">
+                    <h4>Tile Information</h4>
+                    <div id="tile-info"></div>
+                </div>
+            </main>
+        </div>
+
+        <footer id="message-bar">
+            Welcome to WebCity! Start by building roads and zones.
+        </footer>
+    </div>
+
+    <script src="js/buildings.js"></script>
+    <script src="js/grid.js"></script>
+    <script src="js/economy.js"></script>
+    <script src="js/simulation.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
